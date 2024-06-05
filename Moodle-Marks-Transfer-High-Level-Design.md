@@ -11,16 +11,16 @@ In order to reduce the risk of incorrect mappings, pushing data in the wrong pla
 
 ### b) Integration reusability
 
-The UCL API integration strategy is focussed on API reusability within UCL. Moodle being an open source platform, we are uniquely interested in also making our integrations reusable beyond UCL; we know there are 100s of institutions using Moodle & SITS together but there are 100s of unique integrations bespoke to each institution. We are driven as part of this Marks Transfer integration and the upcoming rewrite of MIM to produce a reusable integration that can apply to any Moodle & SITS using institution, in doing so we can foster a collaborative ecosystem that keeps expanding the feature set of this integration to a level not seen before.
+The UCL API integration strategy is focussed on API reusability **within** UCL. Moodle being an open source platform, we are uniquely interested in also making our integrations reusable **beyond** UCL; we know there are 100s of institutions using Moodle & SITS together but there are 100s of unique integrations bespoke to each institution. We are driven as part of this Marks Transfer integration and the upcoming rewrite of MIM to produce a reusable integration that can apply to any Moodle & SITS using institution, in doing so we can foster a collaborative ecosystem that keeps expanding the feature set of this integration to a level not seen before.
 
 
 
 
 In order to achieve this, we need to be able to abstract away the communication interface so that multiple API clients can be used:
 
-Stutalk direct (likely used by most institutions)
-Easikit (UCL bespoke EDM backed by API Gateway & AAD JWTs)
-any other bespoke API platform (e.g. Kings are also rolling out an institutional standardised API platform but which will be different to UCL) - each of which can be implemented as a sub-plugin of the integration.
+* Stutalk direct (likely used by most institutions)
+* Easikit (UCL bespoke EDM backed by API Gateway & AAD JWTs)
+* any other bespoke API platform (e.g. Kings are also rolling out an institutional standardised API platform but which will be different to UCL) - each of which can be implemented as a sub-plugin of the integration.
 
 
 
